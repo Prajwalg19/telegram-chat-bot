@@ -1,0 +1,17 @@
+{
+  "name": "telegram-chat-bot",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts"
+  },
+  "dependencies": {
+    "@chat-adapter/state-redis": "^4.18.0",
+    "@chat-adapter/telegram": "^4.18.0",
+    "@daytonaio/sdk": "^0.149.0",
+    "ai": "^6.0.116",
+    "chat": "^4.18.0",
+    "hono": "^4.12.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
